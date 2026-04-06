@@ -1,0 +1,31 @@
+# =================================================
+# {
+#   "RequestType": "Delete",
+#   "ResponseURL": "https://httpbin.org/put",
+#   "StackId": "test-stack",
+#   "RequestId": "test-request",
+#   "LogicalResourceId": "test-resource",
+#   "ResourceProperties": {
+#     "PeeringConnectionId": "pcx-xxxxxxxxxxxx",
+#     "RequesterVpcId": "vpc-xxxxxxxxxxxxxxxx",
+#     "AccepterVpcId": "vpc-xxxxxxxxxxxxxxxxxxxxx",
+#     "AccepterRoleArn": "arn:aws:iam::xxxxxxxxx:role/xxxxx-xxxx-vpc-peering-role",
+#     "Region": "us-east-1"
+#   }
+# }
+
+# {
+#   "RequestType": "Create",
+#   "ResponseURL": "https://httpbin.org/put",
+#   "StackId": "test-stack",
+#   "RequestId": "test-request",
+#   "LogicalResourceId": "test-resource",
+#   "ResourceProperties": {
+#     "PeeringConnectionId": "pcx-xxxxxxx",
+#     "RequesterVpcId": "vpc-xxxxxxx",
+#     "AccepterVpcId": "vpc-xxxxxxxxx",
+#     "AccepterRoleArn": "arn:aws:iam::xxxxxx:role/xxxxx-xxxxx-vpc-peering-role",
+#     "Region": "us-east-1"
+#   }
+# }
+# ===============================================
